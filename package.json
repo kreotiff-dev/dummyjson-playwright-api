@@ -1,0 +1,17 @@
+{
+  "name": "dummyjson-playwright-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:products": "playwright test tests/products.spec.ts",
+    "test:auth": "playwright test tests/auth.spec.ts",
+    "report": "playwright show-report"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}
